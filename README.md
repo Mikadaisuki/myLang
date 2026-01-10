@@ -1,2 +1,2 @@
 ### 📊 Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mikadaisuki&layout=compact&theme=tokyonight&hide_border=true)
+[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mikadaisuki&layout=compact)](https://github.com/Pranesh-2005/github-readme-stats-fast)
